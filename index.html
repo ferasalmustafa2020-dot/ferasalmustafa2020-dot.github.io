@@ -1,510 +1,470 @@
+
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>GENTLEMAN BARBER</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080808">
+<meta name="description" content="Gentleman Barber - حلاقة رجالية وعناية شخصية في الأبيار، الجزائر العاصمة.">
+<title>Gentleman Barber | الأناقة تبدأ من التفاصيل</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
 <style>
-:root{--black:#080808;--gold:#C6A15B;--ivory:#F4F0E8;--card:#121212;--muted:#9a9a9a}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:"Tajawal","Segoe UI",Tahoma,sans-serif;background:var(--black);color:var(--ivory);line-height:1.7}
-a{color:var(--gold);text-decoration:none}
-header{position:sticky;top:0;z-index:10;background:rgba(8,8,8,.95);border-bottom:1px solid #222;display:flex;justify-content:space-between;align-items:center;padding:14px 6%}
-.logo{color:var(--gold);font-weight:700;letter-spacing:2px;font-size:1.1rem}
-nav a{color:var(--ivory);margin-inline-start:18px;font-size:.95rem}
-nav a:hover{color:var(--gold)}
-section{padding:70px 6%}
-h2{color:var(--gold);font-size:1.8rem;margin-bottom:24px;text-align:center}
-.hero{min-height:85vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;background:radial-gradient(circle at center,#1a1608 0%,#080808 70%)}
-.hero h1{font-size:2.6rem;color:var(--gold);letter-spacing:3px;margin-bottom:10px}
-.hero p{font-size:1.3rem;margin-bottom:28px}
-.btn{display:inline-block;background:var(--gold);color:var(--black);border:none;padding:12px 30px;font-weight:700;border-radius:4px;cursor:pointer;font-size:1rem;font-family:inherit}
-.btn:hover{opacity:.9}
-.btn.ghost{background:transparent;border:1px solid var(--gold);color:var(--gold)}
-.btn.small{padding:6px 12px;font-size:.85rem}
-.btn.danger{background:#8b2b2b;color:var(--ivory)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
-.card{background:var(--card);border:1px solid #222;border-radius:8px;padding:22px}
-.card h3{color:var(--gold);margin-bottom:8px}
-.price{font-weight:700;margin-top:10px}
-.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
-.gallery img,.gallery .ph{width:100%;height:220px;object-fit:cover;border-radius:6px;background:#1c1c1c;display:flex;align-items:center;justify-content:center;color:var(--muted);text-align:center;padding:10px}
-.why li{list-style:none;padding:8px 0;border-bottom:1px solid #222}
-.why li::before{content:"◆ ";color:var(--gold)}
-.field{margin-bottom:14px}
-label{display:block;margin-bottom:6px;color:var(--muted);font-size:.9rem}
-input,select,textarea{width:100%;padding:11px;background:#0d0d0d;border:1px solid #333;color:var(--ivory);border-radius:4px;font-family:inherit;font-size:1rem}
-input:focus,select:focus,textarea:focus{outline:none;border-color:var(--gold)}
-.box{max-width:560px;margin:auto}
-.msg{margin-top:14px;padding:12px;border-radius:4px;display:none}
-.msg.ok{display:block;background:#1d3322;color:#9fe0b0}
-.msg.err{display:block;background:#3a1d1d;color:#f0a0a0}
-.contact a{display:block;margin:10px 0}
-footer{text-align:center;padding:25px;color:var(--muted);border-top:1px solid #222;font-size:.9rem}
-.modal{position:fixed;inset:0;background:rgba(0,0,0,.8);display:none;align-items:center;justify-content:center;z-index:50;padding:16px}
-.modal.show{display:flex}
-.modal .card{width:100%;max-width:420px}
-table{width:100%;border-collapse:collapse;font-size:.88rem;overflow-x:auto;display:block}
-th,td{padding:8px;border-bottom:1px solid #222;text-align:start;vertical-align:top}
-.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
-.tabs button{background:#1a1a1a;color:var(--ivory);border:1px solid #333;padding:8px 14px;border-radius:4px;cursor:pointer;font-family:inherit}
-.tabs button.active{border-color:var(--gold);color:var(--gold)}
-.hidden{display:none!important}
-.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
-.status{font-size:.8rem;padding:2px 8px;border-radius:10px;background:#222}
-.status.pending{background:#4a3d12;color:#f0d68a}
-.status.accepted{background:#1d3322;color:#9fe0b0}
-.status.rejected,.status.cancelled{background:#3a1d1d;color:#f0a0a0}
-.note{color:var(--muted);font-size:.9rem;margin-top:8px}
-.admin-box{max-width:1000px;margin:auto}
-.checks label{display:inline-block;margin-inline-end:12px;color:var(--ivory)}
-@media(max-width:640px){.hero h1{font-size:2rem}nav{display:none}section{padding:50px 5%}}
+:root {
+  --black:#080808;
+  --panel:#121212;
+  --gold:#c6a15b;
+  --ivory:#f4f0e8;
+  --muted:#b8b1a5;
+  --line:rgba(198,161,91,.25);
+}
+
+* {box-sizing:border-box;margin:0;padding:0}
+
+html {scroll-behavior:smooth}
+
+body {
+  background:var(--black);
+  color:var(--ivory);
+  font-family:'Cairo',sans-serif;
+  line-height:1.8;
+}
+
+a {text-decoration:none;color:inherit}
+
+.container {
+  width:min(1100px,90%);
+  margin:auto;
+}
+
+header {
+  position:sticky;
+  top:0;
+  z-index:100;
+  background:rgba(8,8,8,.96);
+  border-bottom:1px solid var(--line);
+}
+
+nav {
+  min-height:75px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+  flex-wrap:wrap;
+}
+
+.logo {
+  direction:ltr;
+  font-family:'Playfair Display',serif;
+  font-size:25px;
+  font-weight:bold;
+}
+
+.logo span {color:var(--gold)}
+
+.links {
+  display:flex;
+  gap:22px;
+  flex-wrap:wrap;
+  font-size:14px;
+  color:var(--muted);
+}
+
+.links a:hover {color:var(--gold)}
+
+.hero {
+  min-height:620px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:70px 20px;
+  background:
+    linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.88)),
+    url('https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1800&q=85') center/cover;
+}
+
+.hero-content {max-width:750px}
+
+.eyebrow {
+  color:var(--gold);
+  letter-spacing:5px;
+  direction:ltr;
+  font-family:'Playfair Display',serif;
+}
+
+.hero h1 {
+  font-size:clamp(35px,6vw,65px);
+  line-height:1.4;
+  margin:15px 0;
+}
+
+.hero p {
+  color:#ddd;
+  font-size:18px;
+  margin-bottom:28px;
+}
+
+.btn,button {
+  display:inline-block;
+  background:var(--gold);
+  color:#100e0a;
+  border:1px solid var(--gold);
+  padding:12px 28px;
+  font-family:'Cairo',sans-serif;
+  font-weight:bold;
+  cursor:pointer;
+  transition:.3s;
+}
+
+.btn:hover,button:hover {
+  background:transparent;
+  color:var(--gold);
+}
+
+section {
+  padding:80px 0;
+  border-bottom:1px solid var(--line);
+}
+
+.section-title {
+  text-align:center;
+  font-size:32px;
+}
+
+.gold-line {
+  width:55px;
+  height:2px;
+  background:var(--gold);
+  margin:15px auto 25px;
+}
+
+.section-desc {
+  color:var(--muted);
+  text-align:center;
+  max-width:650px;
+  margin:0 auto 35px;
+}
+
+.about {
+  text-align:center;
+  max-width:750px;
+  margin:auto;
+  color:var(--muted);
+}
+
+.services {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+  gap:18px;
+}
+
+.service {
+  background:var(--panel);
+  border:1px solid var(--line);
+  padding:28px 15px;
+  text-align:center;
+  transition:.3s;
+}
+
+.service:hover {
+  transform:translateY(-5px);
+  border-color:var(--gold);
+}
+
+.service h3 {font-size:19px;margin-bottom:8px}
+
+.price {
+  color:var(--gold);
+  font-size:21px;
+  font-weight:bold;
+}
+
+.info-card {
+  background:var(--panel);
+  border:1px solid var(--line);
+  padding:25px 15px;
+  text-align:center;
+}
+
+.info-card h3 {color:var(--gold);margin-bottom:10px}
+
+.booking-box {
+  max-width:650px;
+  margin:auto;
+  background:var(--panel);
+  border:1px solid var(--line);
+  padding:30px;
+}
+
+form {display:grid;gap:15px}
+
+input,select {
+  width:100%;
+  padding:14px;
+  background:#090909;
+  color:var(--ivory);
+  border:1px solid #39342b;
+  font-family:'Cairo',sans-serif;
+}
+
+input:focus,select:focus {
+  outline:1px solid var(--gold);
+}
+
+.contact {
+  display:flex;
+  justify-content:center;
+  gap:15px;
+  flex-wrap:wrap;
+}
+
+.contact a {
+  border:1px solid var(--line);
+  padding:12px 20px;
+}
+
+.contact a:hover {
+  border-color:var(--gold);
+  color:var(--gold);
+}
+
+footer {
+  text-align:center;
+  padding:35px 15px;
+  color:var(--muted);
+}
+
+footer strong {
+  color:var(--gold);
+  direction:ltr;
+  display:block;
+  font-family:'Playfair Display',serif;
+  font-size:22px;
+}
+
+@media(max-width:650px) {
+  nav {justify-content:center;padding:12px 0}
+  .links {justify-content:center;gap:12px}
+  section {padding:60px 0}
+  .hero {min-height:500px}
+  .booking-box {padding:18px}
+}
 </style>
 </head>
+
 <body>
 
 <header>
-  <div class="logo">GENTLEMAN BARBER</div>
-  <nav>
-    <a href="#about">من نحن</a>
-    <a href="#services">خدماتنا</a>
-    <a href="#gallery">معرض الأعمال</a>
-    <a href="#booking">احجز موعدك</a>
-    <a href="#contact">تواصل معنا</a>
-  </nav>
+  <div class="container">
+    <nav>
+      <a class="logo" href="#home">GENTLEMAN <span>BARBER</span></a>
+      <div class="links">
+        <a href="#home">الرئيسية</a>
+        <a href="#about">من نحن</a>
+        <a href="#services">الخدمات</a>
+        <a href="#booking">الحجز</a>
+        <a href="#contact">اتصل بنا</a>
+      </div>
+    </nav>
+  </div>
 </header>
 
-<section class="hero">
-  <h1>GENTLEMAN BARBER</h1>
-  <p>الأناقة تبدأ من التفاصيل</p>
-  <a class="btn" href="#booking">احجز موعدك</a>
+<main>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="eyebrow">GENTLEMAN BARBER</div>
+    <h1>الأناقة تبدأ من التفاصيل</h1>
+    <p>العناية بمظهرك... بأسلوب يليق بك.</p>
+    <a class="btn" href="#booking">احجز موعدك الآن</a>
+  </div>
 </section>
 
 <section id="about">
-  <h2>من نحن</h2>
-  <div class="box" style="text-align:center">
-    <p>مركز GENTLEMAN BARBER متخصص في الحلاقة الرجالية والعناية الشخصية بالرجال، نؤمن بأن الأناقة الحقيقية تبدأ من التفاصيل الصغيرة، ونقدم تجربة مريحة وراقية تبدأ من لحظة دخولك وحتى خروجك بمظهر متكامل.</p>
+  <div class="container">
+    <h2 class="section-title">من نحن</h2>
+    <div class="gold-line"></div>
+    <p class="about">
+      في Gentleman Barber نؤمن أن الأناقة ليست مجرد مظهر،
+      بل أسلوب يعكس شخصيتك وثقتك بنفسك.
+      نقدم خدمات الحلاقة والعناية الرجالية
+      باهتمام خاص بالتفاصيل وجودة الخدمة.
+    </p>
   </div>
 </section>
 
 <section id="services">
-  <h2>خدماتنا وأسعارنا</h2>
-  <div class="grid" id="servicesList"></div>
-</section>
+  <div class="container">
+    <h2 class="section-title">خدماتنا</h2>
+    <div class="gold-line"></div>
+    <p class="section-desc">
+      خدمات رجالية تجمع بين الاحترافية والأناقة.
+    </p>
 
-<section id="gallery">
-  <h2>معرض الأعمال</h2>
-  <div class="gallery" id="galleryList"></div>
-</section>
+    <div class="services">
+      <div class="service">
+        <h3>حلاقة الشعر</h3>
+        <p class="price">800 دج</p>
+      </div>
 
-<section>
-  <h2>لماذا تختارنا؟</h2>
-  <ul class="why box">
-    <li>الاهتمام بالتفاصيل</li>
-    <li>الدقة والاحترافية</li>
-    <li>العناية بمظهر العميل</li>
-    <li>تجربة مريحة وأنيقة</li>
-  </ul>
+      <div class="service">
+        <h3>تهذيب اللحية</h3>
+        <p class="price">500 دج</p>
+      </div>
+
+      <div class="service">
+        <h3>الشعر واللحية</h3>
+        <p class="price">1200 دج</p>
+      </div>
+
+      <div class="service">
+        <h3>تنظيف الوجه</h3>
+        <p class="price">1000 دج</p>
+      </div>
+
+      <div class="service">
+        <h3>باقة العناية الكاملة</h3>
+        <p class="price">2000 دج</p>
+      </div>
+    </div>
+  </div>
 </section>
 
 <section id="booking">
-  <h2>احجز موعدك</h2>
-  <form class="box" id="bookingForm">
-    <div class="field"><label for="name">الاسم الكامل</label><input id="name" required></div>
-    <div class="field"><label for="phone">رقم الهاتف</label><input id="phone" type="tel" placeholder="0699xxxxxx" required></div>
-    <div class="field"><label for="service">الخدمة</label><select id="service" required></select></div>
-    <div class="field"><label for="date">التاريخ</label><input id="date" type="date" required></div>
-    <div class="field"><label for="time">الوقت المتاح</label><select id="time" required></select><div class="note" id="timeNote"></div></div>
-    <div class="field"><label for="notes">ملاحظات إضافية</label><textarea id="notes" rows="3"></textarea></div>
-    <button class="btn" type="submit" style="width:100%">إرسال طلب الحجز</button>
-    <div class="msg" id="bookingMsg"></div>
-  </form>
+  <div class="container">
+    <h2 class="section-title">احجز موعدك</h2>
+    <div class="gold-line"></div>
+    <p class="section-desc">
+      أرسل طلب الحجز عبر واتساب وسنتواصل معك لتأكيد الموعد.
+    </p>
+
+    <div class="booking-box">
+      <form id="bookingForm">
+        <input id="name" type="text" placeholder="الاسم الكامل" required>
+        <input id="phone" type="tel" placeholder="رقم هاتفك" required>
+
+        <select id="service" required>
+          <option value="">اختر الخدمة</option>
+          <option>حلاقة الشعر - 800 دج</option>
+          <option>تهذيب اللحية - 500 دج</option>
+          <option>الشعر واللحية - 1200 دج</option>
+          <option>تنظيف الوجه - 1000 دج</option>
+          <option>باقة العناية الكاملة - 2000 دج</option>
+        </select>
+
+        <input id="date" type="date" required>
+        <input id="time" type="time" required>
+
+        <button type="submit">إرسال طلب الحجز عبر واتساب</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section id="hours">
+  <div class="container">
+    <h2 class="section-title">مواعيد العمل</h2>
+    <div class="gold-line"></div>
+
+    <div class="services">
+      <div class="info-card">
+        <h3>أوقات العمل</h3>
+        <p>من الأحد إلى الجمعة</p>
+        <p class="price">09:00 – 19:00</p>
+      </div>
+
+      <div class="info-card">
+        <h3>العطلة الأسبوعية</h3>
+        <p class="price">يوم السبت</p>
+        <p>المركز مغلق</p>
+      </div>
+
+      <div class="info-card">
+        <h3>موقعنا</h3>
+        <p>الأبيار</p>
+        <p>الجزائر العاصمة</p>
+      </div>
+    </div>
+  </div>
 </section>
 
 <section id="contact">
-  <h2>التواصل معنا</h2>
-  <div class="box contact" style="text-align:center">
-    <a href="tel:0699750743">الهاتف: <span dir="ltr">0699750743</span></a>
-    <a href="https://wa.me/213699750743" target="_blank" rel="noopener">واتساب: <span dir="ltr">0699750743</span></a>
-    <a href="mailto:gentlemanbarber.dz@gmail.com">gentlemanbarber.dz@gmail.com</a>
-    <a href="https://www.facebook.com/share/151s12vgsXW/" target="_blank" rel="noopener">Facebook</a>
-    <p class="note">العنوان: يضاف لاحقًا</p>
-  </div>
-</section>
+  <div class="container">
+    <h2 class="section-title">تواصل معنا</h2>
+    <div class="gold-line"></div>
 
-<footer>© GENTLEMAN BARBER - جميع الحقوق محفوظة</footer>
+    <div class="contact">
+      <a href="https://wa.me/213699750743" target="_blank">
+        واتساب
+      </a>
 
-<!-- نافذة تسجيل الدخول -->
-<div class="modal" id="loginModal">
-  <div class="card">
-    <h3 style="color:var(--gold);margin-bottom:14px">دخول لوحة الإدارة</h3>
-    <form id="loginForm">
-      <div class="field"><label for="adminPass">كلمة المرور</label><input id="adminPass" type="password" required></div>
-      <div class="row">
-        <button class="btn" type="submit">دخول</button>
-        <button class="btn ghost" type="button" onclick="closeLogin()">إلغاء</button>
-      </div>
-      <div class="msg err" id="loginMsg"></div>
-    </form>
-  </div>
-</div>
+      <a href="mailto:gentlemanbarber.dz@gmail.com">
+        البريد الإلكتروني
+      </a>
 
-<!-- لوحة الإدارة -->
-<section id="admin" class="hidden">
-  <div class="admin-box">
-    <h2>لوحة الإدارة</h2>
-    <div class="tabs">
-      <button class="active" onclick="setTab('bookings',this)">الحجوزات</button>
-      <button onclick="setTab('services',this)">الخدمات والأسعار</button>
-      <button onclick="setTab('gallery',this)">معرض الأعمال</button>
-      <button onclick="setTab('settings',this)">أوقات العمل وكلمة المرور</button>
-      <button onclick="logout()">تسجيل الخروج</button>
-    </div>
-
-    <div id="tab-bookings" class="tabpanel"><div class="card" style="overflow-x:auto"><div id="bookingsTable"></div></div></div>
-
-    <div id="tab-services" class="tabpanel hidden">
-      <div id="svcAdmin"></div>
-      <div class="card">
-        <h3 style="color:var(--gold);margin-bottom:12px">إضافة خدمة جديدة</h3>
-        <div class="field"><label>اسم الخدمة</label><input id="newSvcName"></div>
-        <div class="field"><label>السعر (دج)</label><input id="newSvcPrice" type="number"></div>
-        <div class="field"><label>الوصف</label><input id="newSvcDesc"></div>
-        <button class="btn small" onclick="addService()">إضافة</button>
-      </div>
-    </div>
-
-    <div id="tab-gallery" class="tabpanel hidden">
-      <div class="card">
-        <div class="field"><label>رابط الصورة (URL)</label><input id="newImg" placeholder="https://..."></div>
-        <button class="btn small" onclick="addImage()">إضافة صورة</button>
-        <p class="note">ارفع الصورة على خدمة استضافة صور (مثل Google Drive أو Imgur) وألصق رابطها المباشر هنا.</p>
-      </div>
-      <div id="galleryAdmin" style="margin-top:14px"></div>
-    </div>
-
-    <div id="tab-settings" class="tabpanel hidden">
-      <div class="card">
-        <div class="field"><label>وقت البداية</label><input id="hStart" type="time"></div>
-        <div class="field"><label>وقت النهاية</label><input id="hEnd" type="time"></div>
-        <div class="field"><label>مدة الموعد (دقيقة)</label><input id="hSlot" type="number" min="5" step="5"></div>
-        <div class="field"><label>أيام الإغلاق</label>
-          <div class="checks" id="closedDays"></div>
-        </div>
-        <div class="field"><label>كلمة مرور الإدارة الجديدة</label><input id="newPass" type="password" placeholder="اتركه فارغًا إذا لا تريد التغيير"></div>
-        <button class="btn small" onclick="saveSettings()">حفظ الإعدادات</button>
-      </div>
+      <a href="https://www.facebook.com/share/151s12vgsXW/" target="_blank">
+        فيسبوك
+      </a>
     </div>
   </div>
 </section>
+
+</main>
+
+<footer>
+  <strong>GENTLEMAN BARBER</strong>
+  <p>الأناقة تبدأ من التفاصيل</p>
+  <p>الأبيار، الجزائر العاصمة</p>
+  <small>© 2026 جميع الحقوق محفوظة</small>
+</footer>
 
 <script>
-const DB_KEY = "gentleman_barber_v1";
-const DAYS = ["الأحد","الاثنين","الثلاثاء","الأربعاء","الخميس","الجمعة","السبت"];
-const STATUS = {pending:"قيد الانتظار",accepted:"مقبول",rejected:"مرفوض",cancelled:"ملغى"};
+document.getElementById("date").min =
+  new Date().toISOString().split("T")[0];
 
-const DEFAULT = {
-  services: [
-    {id:1, name:"حلاقة الشعر", price:800, desc:"قصة عصرية مع عناية دقيقة بالتفاصيل."},
-    {id:2, name:"تهذيب اللحية", price:500, desc:"تشكيل وتهذيب اللحية بدقة واحترافية."},
-    {id:3, name:"حلاقة الشعر واللحية", price:1200, desc:"الباقة الأكثر طلبًا."},
-    {id:4, name:"تنظيف الوجه", price:1000, desc:"تنظيف عميق وترطيب للبشرة."},
-    {id:5, name:"باقة العناية الكاملة", price:2000, desc:"تجربة عناية متكاملة من الرأس حتى الذقن."}
-  ],
-  // أوقات العمل ليست معروفة بعد: غيّرها من لوحة الإدارة
-  hours: {start:"09:00", end:"20:00", slot:30, closedDays:[]},
-  password: "admin123",   // غيّرها فورًا من لوحة الإدارة
-  gallery: [],
-  bookings: []
-};
-
-let db = loadDB();
-let isAdmin = false;
-
-function loadDB(){
-  try {
-    const saved = JSON.parse(localStorage.getItem(DB_KEY));
-    return saved ? {...structuredClone(DEFAULT), ...saved} : structuredClone(DEFAULT);
-  } catch(e){ return structuredClone(DEFAULT); }
-}
-function save(){ localStorage.setItem(DB_KEY, JSON.stringify(db)); }
-
-const $ = s => document.querySelector(s);
-const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const toMin = t => { const [h,m] = t.split(":").map(Number); return h*60+m; };
-const toT = m => String(Math.floor(m/60)).padStart(2,"0")+":"+String(m%60).padStart(2,"0");
-const todayStr = () => { const d = new Date(); return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0"); };
-
-/* ---------- العرض العام ---------- */
-function renderServices(){
-  $("#servicesList").innerHTML = db.services.map(s => `
-    <div class="card">
-      <h3>${esc(s.name)}</h3>
-      <p>${esc(s.desc)}</p>
-      <div class="price">${s.price} دج</div>
-      <button class="btn small" style="margin-top:12px" onclick="pickService(${s.id})">احجز</button>
-    </div>`).join("");
-  $("#service").innerHTML = db.services.map(s => `<option value="${s.id}">${esc(s.name)} - ${s.price} دج</option>`).join("");
-}
-function pickService(id){
-  $("#service").value = id;
-  document.getElementById("booking").scrollIntoView({behavior:"smooth"});
-}
-function renderGallery(){
-  $("#galleryList").innerHTML = db.gallery.length
-    ? db.gallery.map(u => `<img src="${esc(u)}" alt="من أعمالنا" loading="lazy">`).join("")
-    : Array(3).fill(`<div class="ph">أضف صور أعمالك من لوحة الإدارة</div>`).join("");
-}
-
-/* ---------- الحجز ---------- */
-function slotsFor(date){
-  if(!date) return [];
-  const h = db.hours;
-  const wd = new Date(date+"T00:00").getDay();
-  if(h.closedDays.includes(wd) || !h.start || !h.end) return [];
-  const taken = db.bookings
-    .filter(b => b.date === date && (b.status === "pending" || b.status === "accepted"))
-    .map(b => b.time);
-  const isToday = date === todayStr();
-  const nowMin = new Date().getHours()*60 + new Date().getMinutes();
-  const out = [];
-  for(let m = toMin(h.start); m + h.slot <= toMin(h.end); m += h.slot){
-    const t = toT(m);
-    if(taken.includes(t)) continue;
-    if(isToday && m <= nowMin) continue;
-    out.push(t);
-  }
-  return out;
-}
-function updateTimes(){
-  const date = $("#date").value;
-  const slots = slotsFor(date);
-  const sel = $("#time");
-  sel.innerHTML = slots.length
-    ? slots.map(t => `<option value="${t}">${t}</option>`).join("")
-    : `<option value="">لا توجد مواعيد متاحة</option>`;
-  let note = "";
-  if(date){
-    const wd = new Date(date+"T00:00").getDay();
-    if(db.hours.closedDays.includes(wd)) note = "المركز مغلق في هذا اليوم.";
-    else if(!slots.length) note = "لا توجد مواعيد متاحة في هذا اليوم، يرجى اختيار يوم آخر.";
-  }
-  $("#timeNote").textContent = note;
-}
-
-function submitBooking(e){
+document.getElementById("bookingForm").addEventListener("submit", function(e) {
   e.preventDefault();
-  const name = $("#name").value.trim();
-  const phone = $("#phone").value.trim();
-  const sid = Number($("#service").value);
-  const date = $("#date").value;
-  const time = $("#time").value;
-  const notes = $("#notes").value.trim();
-  const msg = $("#bookingMsg");
-  const show = (t, ok) => { msg.textContent = t; msg.className = "msg " + (ok ? "ok" : "err"); };
 
-  if(name.length < 2) return show("يرجى إدخال الاسم الكامل.", false);
-  if(!/^0[5-7]\d{8}$/.test(phone)) return show("يرجى إدخال رقم هاتف جزائري صحيح (10 أرقام).", false);
-  const svc = db.services.find(s => s.id === sid);
-  if(!svc) return show("يرجى اختيار الخدمة.", false);
-  if(!date || !time) return show("يرجى اختيار التاريخ والوقت.", false);
-  if(!slotsFor(date).includes(time)) return show("هذا الموعد غير متاح، يرجى اختيار وقت آخر.", false);
+  const name = document.getElementById("name").value.trim();
+  const phone = document.getElementById("phone").value.trim();
+  const service = document.getElementById("service").value;
+  const date = document.getElementById("date").value;
+  const time = document.getElementById("time").value;
 
-  db.bookings.push({
-    id: Date.now(), name, phone, service: svc.name, price: svc.price,
-    date, time, notes, status: "pending", createdAt: new Date().toISOString()
-  });
-  save();
-  e.target.reset();
-  updateTimes();
-  show("تم إرسال طلب الحجز بنجاح! سنتواصل معك لتأكيد الموعد.", true);
-}
-
-/* ---------- تسجيل الدخول ---------- */
-function openLogin(){
-  $("#loginModal").classList.add("show");
-  $("#adminPass").value = "";
-  $("#loginMsg").textContent = "";
-}
-function closeLogin(){ $("#loginModal").classList.remove("show"); }
-function login(e){
-  e.preventDefault();
-  if($("#adminPass").value === db.password){
-    isAdmin = true;
-    closeLogin();
-    $("#admin").classList.remove("hidden");
-    renderAdmin();
-    document.getElementById("admin").scrollIntoView({behavior:"smooth"});
-  } else {
-    $("#loginMsg").textContent = "كلمة المرور غير صحيحة.";
+  if (!name || !phone || !service || !date || !time) {
+    alert("يرجى ملء جميع البيانات.");
+    return;
   }
-}
-function logout(){
-  isAdmin = false;
-  $("#admin").classList.add("hidden");
-  location.hash = "";
-}
-function setTab(name, btn){
-  document.querySelectorAll(".tabpanel").forEach(p => p.classList.add("hidden"));
-  document.getElementById("tab-"+name).classList.remove("hidden");
-  document.querySelectorAll(".tabs button").forEach(b => b.classList.remove("active"));
-  if(btn) btn.classList.add("active");
-  renderAdmin();
-}
 
-/* ---------- إدارة الحجوزات ---------- */
-function renderBookings(){
-  const list = [...db.bookings].sort((a,b) => (a.date+a.time).localeCompare(b.date+b.time));
-  $("#bookingsTable").innerHTML = list.length ? `
-    <table>
-      <tr><th>الاسم</th><th>الهاتف</th><th>الخدمة</th><th>التاريخ</th><th>الوقت</th><th>ملاحظات</th><th>الحالة</th><th>إجراءات</th></tr>
-      ${list.map(b => `
-        <tr>
-          <td>${esc(b.name)}</td>
-          <td dir="ltr">${esc(b.phone)}</td>
-          <td>${esc(b.service)}</td>
-          <td>${esc(b.date)}</td>
-          <td>${esc(b.time)}</td>
-          <td>${esc(b.notes)}</td>
-          <td><span class="status ${b.status}">${STATUS[b.status]}</span></td>
-          <td><div class="row">
-            <button class="btn small" onclick="setStatus(${b.id},'accepted')">قبول</button>
-            <button class="btn small ghost" onclick="setStatus(${b.id},'rejected')">رفض</button>
-            <button class="btn small ghost" onclick="setStatus(${b.id},'cancelled')">إلغاء</button>
-            <button class="btn small ghost" onclick="editTime(${b.id})">تعديل الموعد</button>
-            <button class="btn small danger" onclick="delBooking(${b.id})">حذف</button>
-          </div></td>
-        </tr>`).join("")}
-    </table>` : `<p>لا توجد حجوزات بعد.</p>`;
-}
-function setStatus(id, status){
-  const b = db.bookings.find(x => x.id === id);
-  if(!b) return;
-  b.status = status;
-  save(); renderBookings();
-}
-function editTime(id){
-  const b = db.bookings.find(x => x.id === id);
-  if(!b) return;
-  const date = prompt("التاريخ الجديد (YYYY-MM-DD):", b.date);
-  if(!date) return;
-  const time = prompt("الوقت الجديد (HH:MM):", b.time);
-  if(!time) return;
-  const conflict = db.bookings.some(x => x.id !== id && x.date === date && x.time === time
-    && (x.status === "pending" || x.status === "accepted"));
-  if(conflict) return alert("هذا الموعد محجوز بالفعل.");
-  b.date = date; b.time = time;
-  save(); renderBookings();
-}
-function delBooking(id){
-  if(!confirm("هل أنت متأكد من حذف هذا الحجز؟")) return;
-  db.bookings = db.bookings.filter(x => x.id !== id);
-  save(); renderBookings();
-}
+  const selectedDate = new Date(date + "T12:00:00");
+  if (selectedDate.getDay() === 6) {
+    alert("يوم السبت عطلة أسبوعية. اختر يومًا آخر.");
+    return;
+  }
 
-/* ---------- إدارة الخدمات ---------- */
-function renderServicesAdmin(){
-  $("#svcAdmin").innerHTML = db.services.map(s => `
-    <div class="card" style="margin-bottom:12px">
-      <div class="field"><label>اسم الخدمة</label><input id="sn${s.id}" value="${esc(s.name)}"></div>
-      <div class="field"><label>السعر (دج)</label><input id="sp${s.id}" type="number" value="${s.price}"></div>
-      <div class="field"><label>الوصف</label><input id="sd${s.id}" value="${esc(s.desc)}"></div>
-      <div class="row">
-        <button class="btn small" onclick="saveService(${s.id})">حفظ</button>
-        <button class="btn small danger" onclick="delService(${s.id})">حذف</button>
-      </div>
-    </div>`).join("");
-}
-function saveService(id){
-  const s = db.services.find(x => x.id === id);
-  s.name = $("#sn"+id).value.trim();
-  s.price = Number($("#sp"+id).value);
-  s.desc = $("#sd"+id).value.trim();
-  save(); renderServices(); renderServicesAdmin();
-  alert("تم حفظ الخدمة.");
-}
-function delService(id){
-  if(!confirm("هل تريد حذف هذه الخدمة؟")) return;
-  db.services = db.services.filter(x => x.id !== id);
-  save(); renderServices(); renderServicesAdmin();
-}
-function addService(){
-  const name = $("#newSvcName").value.trim();
-  const price = Number($("#newSvcPrice").value);
-  const desc = $("#newSvcDesc").value.trim();
-  if(!name || !price) return alert("أدخل اسم الخدمة وسعرها.");
-  db.services.push({id: Date.now(), name, price, desc});
-  save();
-  ["#newSvcName","#newSvcPrice","#newSvcDesc"].forEach(s => $(s).value = "");
-  renderServices(); renderServicesAdmin();
-}
+  if (time < "09:00" || time > "19:00") {
+    alert("أوقات الحجز من 09:00 صباحًا إلى 19:00 مساءً.");
+    return;
+  }
 
-/* ---------- معرض الأعمال ---------- */
-function renderGalleryAdmin(){
-  $("#galleryAdmin").innerHTML = db.gallery.length
-    ? db.gallery.map((u,i) => `
-        <div class="card" style="margin-bottom:12px">
-          <img src="${esc(u)}" style="width:100%;max-height:200px;object-fit:cover;border-radius:6px;margin-bottom:10px">
-          <button class="btn small danger" onclick="delImage(${i})">حذف الصورة</button>
-        </div>`).join("")
-    : `<p>لا توجد صور بعد.</p>`;
-}
-function addImage(){
-  const url = $("#newImg").value.trim();
-  if(!/^https?:\/\//.test(url)) return alert("أدخل رابطًا صحيحًا يبدأ بـ https://");
-  db.gallery.push(url);
-  save(); $("#newImg").value = "";
-  renderGallery(); renderGalleryAdmin();
-}
-function delImage(i){
-  db.gallery.splice(i,1);
-  save(); renderGallery(); renderGalleryAdmin();
-}
+  const message =
+    "طلب حجز جديد - Gentleman Barber%0A" +
+    "الاسم: " + encodeURIComponent(name) + "%0A" +
+    "الهاتف: " + encodeURIComponent(phone) + "%0A" +
+    "الخدمة: " + encodeURIComponent(service) + "%0A" +
+    "التاريخ: " + encodeURIComponent(date) + "%0A" +
+    "الوقت: " + encodeURIComponent(time);
 
-/* ---------- الإعدادات ---------- */
-function renderSettings(){
-  $("#hStart").value = db.hours.start;
-  $("#hEnd").value = db.hours.end;
-  $("#hSlot").value = db.hours.slot;
-  $("#closedDays").innerHTML = DAYS.map((d,i) => `
-    <label><input type="checkbox" value="${i}" ${db.hours.closedDays.includes(i)?"checked":""} style="width:auto"> ${d}</label>`).join("");
-}
-function saveSettings(){
-  const closed = [...document.querySelectorAll("#closedDays input:checked")].map(c => Number(c.value));
-  db.hours = {
-    start: $("#hStart").value,
-    end: $("#hEnd").value,
-    slot: Number($("#hSlot").value) || 30,
-    closedDays: closed
-  };
-  const np = $("#newPass").value;
-  if(np.length >= 6) db.password = np;
-  else if(np) return alert("كلمة المرور يجب أن تكون 6 أحرف على الأقل.");
-  save(); $("#newPass").value = "";
-  updateTimes();
-  alert("تم حفظ الإعدادات.");
-}
-
-function renderAdmin(){
-  renderBookings();
-  renderServicesAdmin();
-  renderGalleryAdmin();
-  renderSettings();
-}
-
-/* ---------- التشغيل ---------- */
-document.getElementById("bookingForm").addEventListener("submit", submitBooking);
-document.getElementById("loginForm").addEventListener("submit", login);
-$("#date").min = todayStr();
-$("#date").addEventListener("change", updateTimes);
-$("#service").addEventListener("change", updateTimes);
-window.addEventListener("hashchange", () => { if(location.hash === "#admin") openLogin(); });
-if(location.hash === "#admin") openLogin();
-document.querySelector('a[href="#admin"]');
-
-renderServices();
-renderGallery();
-updateTimes();
+  window.open(
+    "https://wa.me/213699750743?text=" + message,
+    "_blank"
+  );
+});
 </script>
+
 </body>
 </html>
